@@ -82,6 +82,7 @@ while(game_Over==False):#while not game_Over:
         print(stages[7-life])
    if life==0:
         print("you lose")
+        print(f"True word is {chosen_word}")
         game_Over=True     
 
   
